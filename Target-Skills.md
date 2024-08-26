@@ -8,3 +8,4 @@
 * Scrum
 * IELTS
 * OPS / Design Patterns
+* Linux
