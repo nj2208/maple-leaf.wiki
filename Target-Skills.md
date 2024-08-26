@@ -16,6 +16,7 @@
 * NO SQL
 * DNS, load balancing
 * SSO ( OIDC/OAUTH2)
+* CACHE ( REDIS)
 
 
 
