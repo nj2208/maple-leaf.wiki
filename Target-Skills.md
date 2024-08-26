@@ -11,4 +11,9 @@
 * OPS / Design Patterns
 * Linux
 * Bash
+* Kafka
+* Gateway any one 
+* NO SQL
+* DNS, load balancing
+* 
 
