@@ -23,7 +23,8 @@
 * CACHE ( REDIS)
 * PUSH Notification
 * GIT Commands
-*
+* 12 factor app
+* 
 
 
 
