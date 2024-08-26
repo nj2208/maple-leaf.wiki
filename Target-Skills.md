@@ -1,11 +1,11 @@
-* Java
-* Springboot
+* Java - Core Java , Collections , Multithreading , Generics
+* Springboot - Transaction Management , Concurrancy , optimistic , pessismitic
 * Cloud ( Azure )
 * Microservices
 * System Design
-* Devops
-* Kubernetes
-* SQL
+* Devops - Jenkins , Docker
+* Kubernetes - Daaemon sets, persistance volumes 
+* SQL - Queries , Indexing , Stored Procedures 
 * Scrum
 * IELTS
 * OPS / Design Patterns
@@ -15,5 +15,5 @@
 * Gateway any one 
 * NO SQL
 * DNS, load balancing
-* 
+
 
