@@ -16,10 +16,13 @@
 * NO SQL
 * DNS, load balancing
 * SSO ( OIDC/OAUTH2)
+
 * Deployment Rollback
 * ARGO CD
 
 * CACHE ( REDIS)
+* PUSH Notification
+*
 
 
 
