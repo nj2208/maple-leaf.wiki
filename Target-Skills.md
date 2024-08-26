@@ -15,5 +15,7 @@
 * Gateway any one 
 * NO SQL
 * DNS, load balancing
+* SSO ( OIDC/OAUTH2)
+
 
 
